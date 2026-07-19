@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Media & Generated files
+*.mp4
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+preview.html
+preview_assets/
+playlist.json
+*:Zone.Identifier
+
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
